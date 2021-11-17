@@ -7,3 +7,4 @@
 
 🗓 **진행 상황**
 - [2021.11.13 1회](https://github.com/de-vook/The-Essence-of-Object-Orientation/wiki/2021.11.13-1%ED%9A%8C)
+- [2021.11.17 2회](https://github.com/de-vook/The-Essence-of-Object-Orientation/wiki/2021.11.17-2%ED%9A%8C)
