@@ -10,3 +10,4 @@
 - [2021.11.17 2회](https://github.com/de-vook/The-Essence-of-Object-Orientation/wiki/2021.11.17-2%ED%9A%8C)
 - [2021.11.24 3회](https://github.com/de-vook/The-Essence-of-Object-Orientation/wiki/2021.11.24-3%ED%9A%8C)
 - [2021.12.08 4회](https://github.com/de-vook/The-Essence-of-Object-Orientation/wiki/2021.12.08-4%ED%9A%8C)
+- [2021.12.15 5회](https://github.com/de-vook/The-Essence-of-Object-Orientation/wiki/2021.12.15-5%ED%9A%8C)
